@@ -12,9 +12,9 @@ In version 3.0, the main development branch of this fork from [inf-ruby](https:/
 
 iRuby version 3.0 has been locally tested on Linux, FreeBSD, and Cygwin Ruby platforms.
 
-## Divergences to in-ruby
+## Divergences to inf-ruby
 
-An abbreviated overview of how this fork diverges from [inf-ruby](https://github.com/nonsequitur/inf-ruby):
+An abbreviated overview of features, in how this fork may diverge from [inf-ruby](https://github.com/nonsequitur/inf-ruby):
 
 * Different implementation syntax. *iRuby* develops a specific data structure for values in 
 * Threading support (preliminary)
@@ -25,3 +25,9 @@ An abbreviated overview of how this fork diverges from [inf-ruby](https://github
 * Additional behaviors for interacting with the input history in the Ruby process buffer
 * iRuby provides support for storage and restoral of Ruby process buffers, under `desktop-save` and `desktop-read`
 * iRuby distribution to ELPA for is presently unmaintained
+
+## Known Issues
+
+* Documentation needs update
+* Needs testing on platforms other than IRB
+* Needs distribution to ELPA
