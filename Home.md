@@ -19,7 +19,9 @@ An abbreviated overview of features, in how this fork may diverge from [inf-ruby
 * Different implementation syntax. *iRuby* develops a specific data structure for values in 
 * Threading support (preliminary)
 * Interaction with the underlying Ruby process (preliminary)
-* Different support for interactive completion. As one point of divergence, *iRuby* uses values from `iruby-implementations` for determining a Ruby _completion form_ to use for each implementation. Up to iRuby version 3.0, this has been tested only with IRB.
+* Different support for interactive completion. 
+  * As one point of divergence, *iRuby* uses values from `iruby-implementations` for determining a Ruby _completion form_ to use for each implementation. Up to iRuby version 3.0, this has been tested only with IRB.
+  * As a further point of divergence, *iRuby* allows selecting a syntax table from either [`enh-ruby-mode`](https://github.com/zenspider/enhanced-ruby-mode) or the popular `ruby-mode` distributed with Emacs. This may affect the Emacs side of behaviors for input completion in an iRuby process buffer.
 * Different global storage for Ruby process buffers (comint), adding a new `iruby-read-process` function for support of interactive commands using this internal data structure. The original buffer-local variable `inf-ruby-buffer` has been retained as `iruby-buffer`
 * Slightly different semantics for selecting the active Ruby process buffer. iRuby defines a function, `iruby-get-prevailing-buffer` such that provides support for optional project/console directory parsing - similar to *inf-ruby* - as well as implementing the original support for buffer-local and global selection of an active Ruby process buffer
 * Additional behaviors for interacting with the input history in the Ruby process buffer
