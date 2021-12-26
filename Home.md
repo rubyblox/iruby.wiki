@@ -1,0 +1,27 @@
+# iRuby, an interactive Ruby environment for Emacs platforms
+
+## Introduction
+
+This project is an independent fork of the original [inf-ruby](https://github.com/nonsequitur/inf-ruby)
+
+## Supported Platforms
+
+The iRuby project will endeavor to ensure portability onto popular and lesser-known Ruby implementations.
+
+In version 3.0, the main development branch of this fork from [inf-ruby](https://github.com/nonsequitur/inf-ruby) provides full support for IRB, with other implementations presently untested. 
+
+iRuby version 3.0 has been locally tested on Linux, FreeBSD, and Cygwin Ruby platforms.
+
+## Divergences to in-ruby
+
+An abbreviated overview of how this fork diverges from [inf-ruby](https://github.com/nonsequitur/inf-ruby):
+
+* Different implementation syntax. *iRuby* develops a specific data structure for values in 
+* Threading support (preliminary)
+* Interaction with the underlying Ruby process (preliminary)
+* Different support for interactive completion. As one point of divergence, *iRuby* uses values from `iruby-implementations` for determining a Ruby _completion form_ to use for each implementation. Up to iRuby version 3.0, this has been tested only with IRB.
+* Different global storage for Ruby process buffers (comint), adding a new `iruby-read-process` function for support of interactive commands using this internal data structure. The original buffer-local variable `inf-ruby-buffer` has been retained as `iruby-buffer`
+* Slightly different semantics for selecting the active Ruby process buffer. iRuby defines a function, `iruby-get-prevailing-buffer` such that provides support for optional project/console directory parsing - similar to *inf-ruby* - as well as implementing the original support for buffer-local and global selection of an active Ruby process buffer
+* Additional behaviors for interacting with the input history in the Ruby process buffer
+* iRuby provides support for storage and restoral of Ruby process buffers, under `desktop-save` and `desktop-read`
+* iRuby distribution to ELPA for is presently unmaintained
