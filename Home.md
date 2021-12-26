@@ -12,6 +12,12 @@ In version 3.0, the main development branch of this fork from [inf-ruby](https:/
 
 iRuby version 3.0 has been locally tested on Linux, FreeBSD, and Cygwin Ruby platforms.
 
+## Common Features
+
+The iRuby project has retained most of the functional nature of the original `inf-ruby` API
+
+iRuby library versions have continued from inf-ruby at the point of fork, now at iRuby version 3
+
 ## Divergences to inf-ruby
 
 An abbreviated overview of features, in how this fork may diverge from [inf-ruby](https://github.com/nonsequitur/inf-ruby):
