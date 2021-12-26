@@ -16,7 +16,7 @@ iRuby version 3.0 has been locally tested on Linux, FreeBSD, and Cygwin Ruby pla
 
 An abbreviated overview of features, in how this fork may diverge from [inf-ruby](https://github.com/nonsequitur/inf-ruby):
 
-* Different implementation syntax. *iRuby* develops a specific data structure for values in 
+* Different ways to define a Ruby implementation. *iRuby* develops a specific data structure for values in `iruby-implementations`, with properties that provide information for implementation-specific forms within an iRuby process buffer.
 * Threading support (preliminary)
 * Interaction with the underlying Ruby process (preliminary)
 * Different support for interactive completion. 
