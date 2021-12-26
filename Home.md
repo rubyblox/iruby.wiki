@@ -23,11 +23,20 @@ An abbreviated overview of features, in how this fork may diverge from [inf-ruby
 * Different global storage for Ruby process buffers (comint), adding a new `iruby-read-process` function for support of interactive commands using this internal data structure. The original buffer-local variable `inf-ruby-buffer` has been retained as `iruby-buffer`
 * Slightly different semantics for selecting the active Ruby process buffer. iRuby defines a function, `iruby-get-prevailing-buffer` such that provides support for optional project/console directory parsing - similar to *inf-ruby* - as well as implementing the original support for buffer-local and global selection of an active Ruby process buffer
 * Additional behaviors for interacting with the input history in the Ruby process buffer
+* Customizable modeline labels - options for `iruby-minor-mode` and in Ruby process buffers, `iruby-mode`, in the `defcustom` group `iruby-ui`
 * iRuby provides support for storage and restoral of Ruby process buffers, under `desktop-save` and `desktop-read`
-* iRuby distribution to ELPA for is presently unmaintained
+* iRuby distribution to ELPA is presently unmaintained
 
 ## Known Issues
 
 * Documentation needs update
 * Needs testing on platforms other than IRB
 * Needs distribution to ELPA
+
+## TBD - Features in Development
+
+* Project support - API and user interface (Gem projects, other)
+* Asynchronous I/O with the Ruby process - implementation of a rudimentary transaction tagging protocol
+* Ruby initialization in Ruby process buffers - Implementing custom Ruby code (e.g extending IRB for runtime config) and referencing custom code under `iruby-implementations`
+* Storing the comint input ring for each implementation, in lieu of the full history of text sent to the underlying Ruby process, such that the underlying Ruby process may presently store in its own history file.
+* Debugger support (may be gem-specific)
